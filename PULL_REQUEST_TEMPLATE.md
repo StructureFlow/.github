@@ -1,11 +1,11 @@
 # Description
 
->Describe what the PR changes (and delete this line)
+>Describe what the PR changes **and delete this line**
 
 # Issues
 
->List the shortcut stories addressed (and delete this line)
-- [sc-xxxxx]
+>List the Jira stories addressed (Shortcut should be sc-xxxxx) **and delete this line**
+- [sce-xxxxx]
 
 ## Checklist
 
